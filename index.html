@@ -15,7 +15,7 @@
     const raw=Uint8Array.from(atob(code.replace(/-/g,'+').replace(/_/g,'/')+'='),c=>c.charCodeAt(0))
     const key=await crypto.subtle.importKey('raw',raw,'AES-GCM',false,['decrypt'])
     const compact=typeof DecompressionStream==='function' && typeof Blob.prototype.stream==='function'
-    const response=await fetch((compact?'./mobile.bin':'./game.bin')+'?v=0ef1c1ccf8182d84',{credentials:'omit',referrerPolicy:'no-referrer'})
+    const response=await fetch((compact?'./mobile.bin':'./game.bin')+'?v=0067488d72397394',{credentials:'omit',referrerPolicy:'no-referrer'})
     if(!response.ok)throw new Error('load')
     const data=new Uint8Array(await response.arrayBuffer())
     const bytes=await crypto.subtle.decrypt({name:'AES-GCM',iv:data.subarray(0,12)},key,data.subarray(12))
