@@ -39,7 +39,7 @@ THE SOFTWARE.
 <div id="loading" role="status"><div class="card"><h1><b>老板</b>别追啦</h1><img class="stage" alt="" src="start-1086.webp"><div class="track"><div class="glide"></div></div><strong id="phase">准备片场</strong><small id="help"></small><div><button id="again" hidden>重新加载</button> <button id="copy" hidden>复制链接</button></div></div></div>
 <style>#loading .glide.active:after{width:var(--load);animation:none;transition:width .14s}#loading small{font-size:14px}#loading button{padding:10px 16px;margin:7px 5px}#loading [hidden]{display:none}</style><script>(async function(){
   const hint=document.getElementById('phase'), meter=document.querySelector('.glide'), retry=document.getElementById('again'), help=document.getElementById('help'), copy=document.getElementById('copy')
-  const wx=/MicroMessenger/i.test(navigator.userAgent), ver='ade53f4f1aaf087d'
+  const wx=/MicroMessenger/i.test(navigator.userAgent), ver='88272bcba3aa8bcb'
   const msg=wx?'点右上角 ···  在浏览器打开':'也可以复制链接到系统浏览器'
   const warn=(text,action)=>{
     hint.textContent=text;help.textContent=action?msg:'';retry.hidden=!action;copy.hidden=!action
